@@ -1,0 +1,23 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Subash",
+      "email": "subash@gmail.com",
+      "course": "FUll stack"
+    },
+    {
+      "id": "2",
+      "name": "Arulmozhi",
+      "email": "arulmozhi@gmail.com",
+      "course": "JAVA"
+    },
+    {
+      "name": "malar",
+      "email": "malar@gmail.com",
+      "course": "Linux",
+      "id": "4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
